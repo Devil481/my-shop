@@ -1,0 +1,159 @@
+/* Cartlist.css - Dark Mode Version */
+
+/* Container */
+.cart-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 25px;
+  background: #1f1f1f; /* Dark card background */
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;
+}
+
+/* Header */
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.cart-header h2 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.cart-count {
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+/* Cart Items */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #333;
+  transition: background 0.2s;
+}
+
+.cart-item:hover {
+  background: #2a2a2a;
+  border-radius: 10px;
+}
+
+.item-info {
+  display: flex;
+  gap: 20px;
+  flex: 2;
+  align-items: center;
+}
+
+.item-info img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #444;
+}
+
+.item-details h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.item-details p {
+  margin: 5px 0 0 0;
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+/* Item Action */
+.item-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  flex: 1;
+}
+
+.item-quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity {
+  width: 60px;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border: 1px solid #555;
+  border-radius: 8px;
+  text-align: center;
+  background: #2a2a2a;
+  color: #eee;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.quantity:focus {
+  border-color: #1e90ff;
+}
+
+/* Price and Button */
+.price {
+  font-weight: bold;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.btn {
+  background-color: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  background-color: #e04344;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.cart-footer {
+  text-align: right;
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding-top: 20px;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item-action {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .item-quantity {
+    flex-direction: row;
+    gap: 10px;
+  }
+}

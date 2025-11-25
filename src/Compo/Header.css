@@ -1,0 +1,112 @@
+/* Header Container */
+*{
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: #0f0f0f;
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #06d6a0;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffffffcc;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+nav ul li a:hover {
+  color: #06d6a0;   /* Green highlight */
+}
+
+/* Clear Cart Button */
+.BN {
+  padding: 10px 18px;
+  background-color: #ef476f;
+  border: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.BN:hover {
+  background-color: #d93a60;
+  transform: translateY(-2px);
+}
+
+.BN:active {
+  transform: translateY(0);
+}
+
+/* Cart Component Container (optional styling) */
+header > * {
+  margin-left: 15px;
+}
+
+
+/* Cart Container */
+.cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Cart Icon */
+.cart-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  filter: invert(100%);  /* Makes white icon if it's dark */
+  transition: transform 0.2s ease;
+}
+
+.cart-icon:hover {
+  transform: scale(1.1);
+}
+
+/* Cart Count Badge */
+.class-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: #ef476f;   /* Red badge */
+  color: #0f94f39f;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 3px 7px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 20px;
+  min-height: 20px;
+  box-shadow: 0 0 8px rgb(0, 0, 0);
+}
